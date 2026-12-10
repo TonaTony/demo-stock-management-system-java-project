@@ -18,13 +18,13 @@ any functionality because login is required to access the system functionalities
 
 ## Screenshots:
 
-[Screenshot](./Screenshot-Login.png)
+![Screenshot](./Screenshot-Login.png)
 
-[Screenshot](./Screenshot-Register.png)
+![Screenshot](./Screenshot-Register.png)
 
-[Screenshot](./Screenshot-Dashboard.png)
+![Screenshot](./Screenshot-Dashboard.png)
 
-[Screenshot](./Screenshot-Account.png)
+![Screenshot](./Screenshot-Account.png)
 
 ## Instructions:
 - Choose an option to run/try.
