@@ -22,9 +22,9 @@ any functionality because login is required to access the system functionalities
 
 ![Screenshot](./Screenshot-Register.png)
 
-![Screenshot](./Screenshot-Dashboard.png)
-
 ![Screenshot](./Screenshot-Account.png)
+
+![Screenshot](./Screenshot-Dashboard.png)
 
 ## Instructions:
 - Choose an option to run/try.
